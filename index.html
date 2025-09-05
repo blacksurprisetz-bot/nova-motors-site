@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nova Motors | Drive Your Dream</title>
+  <style>
+    body { margin: 0; font-family: Arial, sans-serif; background-color: #f9f9f9; color: #333; }
+    header { background: #111; color: #fff; padding: 20px; text-align: center; }
+    header img { max-width: 150px; }
+    nav { background: #222; padding: 10px; text-align: center; }
+    nav a { color: #fff; margin: 0 15px; text-decoration: none; font-weight: bold; }
+    nav a:hover { color: #ff4444; }
+    .hero { background: url('https://images.unsplash.com/photo-1503376780353-7e6692767b70') no-repeat center center/cover;
+            color: white; text-align: center; padding: 100px 20px; }
+    .hero h1 { font-size: 3em; margin: 0; }
+    .section { padding: 50px 20px; max-width: 1200px; margin: auto; }
+    .cars { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+    .car-card { background: #fff; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 6px rgba(0,0,0,0.1); transition: transform 0.2s; }
+    .car-card:hover { transform: translateY(-5px); }
+    .car-card img { width: 100%; height: 180px; object-fit: cover; }
+    .car-card .info { padding: 15px; }
+    .car-card .info h3 { margin: 0 0 10px; color: #111; }
+    .contact { background: #222; color: #fff; text-align: center; padding: 40px 20px; }
+    footer { background: #111; color: #aaa; text-align: center; padding: 15px; font-size: 0.9em; }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="logo.png" alt="Nova Motors Logo">
+    <h1>Nova Motors</h1>
+    <p>Drive Your Dream</p>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#cars">Cars</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section class="hero" id="home">
+    <h1>Welcome to Nova Motors</h1>
+    <p>Your Trusted Car Dealer in Tanzania</p>
+  </section>
+
+  <section class="section" id="cars">
+    <h2>Latest Cars</h2>
+    <div class="cars">
+      <div class="car-card">
+        <img src="https://images.unsplash.com/photo-1549924231-f129b911e442" alt="Car 1">
+        <div class="info">
+          <h3>Toyota Ractis (2009)</h3>
+          <p>97,000 KM | Petrol | 1490cc | Silver</p>
+          <p><strong>Price: TZS 12,500,000</strong></p>
+        </div>
+      </div>
+      <div class="car-card">
+        <img src="https://images.unsplash.com/photo-1525609004556-c46c7d6cf023" alt="Car 2">
+        <div class="info">
+          <h3>Nissan X-Trail (2015)</h3>
+          <p>65,000 KM | Petrol | 2000cc | White</p>
+          <p><strong>Price: TZS 35,000,000</strong></p>
+        </div>
+      </div>
+      <div class="car-card">
+        <img src="https://images.unsplash.com/photo-1616788075375-5acb88e99b9c" alt="Car 3">
+        <div class="info">
+          <h3>BMW X5 (2014)</h3>
+          <p>80,000 KM | Diesel | 3000cc | Black</p>
+          <p><strong>Price: TZS 85,000,000</strong></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <h2>About Nova Motors</h2>
+    <p>At Nova Motors, we pride ourselves on providing high-quality, reliable cars to customers across Tanzania. Whether you’re looking for your first car or upgrading to a premium model, we are here to help you drive your dream. We also offer trade-ins, inspection services, and car sourcing from trusted international markets.</p>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p>📍 Dar es Salaam, Tanzania</p>
+    <p>📲 WhatsApp: <a href="https://wa.me/255759465373" style="color:#ff4444; text-decoration:none;">+255 759 465 373</a></p>
+    <p>📧 Email: info@novamotors.co.tz</p>
+    <p>📸 Instagram: <a href="https://instagram.com/novamotorstz" style="color:#ff4444; text-decoration:none;">@NovaMotorsTZ</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 Nova Motors. All rights reserved.</p>
+  </footer>
+</body>
+</html>
